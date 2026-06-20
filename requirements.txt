@@ -46,7 +46,7 @@ platformdirs==4.9.6
 py-key-value-aio==0.4.4
 pycparser==3.0
 pydantic==2.13.2
-pydantic-settings==2.13.1
+pydantic-settings==2.14.2
 pydantic_core==2.46.2
 Pygments==2.20.0
 PyJWT==2.12.1
